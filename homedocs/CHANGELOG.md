@@ -1,5 +1,13 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## 4.0.0-beta.2
+
+- Pages are edited from the page's ⋮ menu ("Edit page"), the sidebar has its own Edit/Done
+  button for adding, renaming, moving and deleting pages. The global edit mode switch is gone.
+- The editor's formatting buttons no longer look disabled, and the formatting bar stays below the
+  page header and takes less space on phones
+- Undo and Redo buttons while editing, in the visual and the markdown editor
+
 ## 4.0.0-beta.1
 
 Complete rewrite, the code now lives in [wendevlin/homedocs](https://github.com/wendevlin/homedocs).

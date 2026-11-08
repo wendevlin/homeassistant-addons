@@ -10,4 +10,4 @@ labels:
   org.opencontainers.image.licenses: "Apache License 2.0"
 args:
   # commit of https://github.com/wendevlin/homedocs that this version builds
-  HOMEDOCS_REF: "8b0014f4f16ff36e76c5c730d05f1c1880d1ba9a"
+  HOMEDOCS_REF: "4def1c18a10bc0bb7fc1b6dfd24bf472b4b91493"

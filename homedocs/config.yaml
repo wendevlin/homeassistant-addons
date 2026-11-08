@@ -1,6 +1,6 @@
 name: Homedocs (Beta)
 description: Document your home with Markdown
-version: "4.0.0-beta.1"
+version: "4.0.0-beta.2"
 slug: homedocs_beta
 url: https://github.com/wendevlin/homedocs
 init: false
